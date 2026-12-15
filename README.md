@@ -11,6 +11,9 @@ Get suggestions for the next track and write your own transition notes.
 - Download the package for your OS from the release page (https://github.com/Syrious/Transition-Notebook/releases/latest)
 - Execute the file. An installer will open. Follow the instructions
 
+## Run locally
+After the installation, open the app. You will see a small window that allows you to open network access and quit the application, and a browser window should open with the app itself.
+
 ## Run as server
 
 If you want to run it as a server, you have two options:

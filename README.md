@@ -43,6 +43,11 @@ In local mode, you can click the "Quit" button in the small UI window or find th
 For servers, run `docker compose down` from the same folder where the `docker-compose.yml` is located.
 
 # Features
+
+<img width="1560" height="1245" alt="image" src="https://github.com/user-attachments/assets/c137a33a-dc89-4ef3-8dac-b0e96575bd1b" />
+
+
+
 ## Custom transition notes
 
 Hot cues and memory cues are rendered as symbols.
@@ -56,7 +61,6 @@ Get suggestions based on the current song's tonality and BPM.
 ## Settings
 Access setting via the ... menu on the top right
 <img width="484" height="476" alt="image" src="https://github.com/user-attachments/assets/423be72e-ecdd-4724-9282-24b6489113d5" />
-
 
 ## Save session
 Mark played tracks as `played`. They won't be suggested in this session again. 

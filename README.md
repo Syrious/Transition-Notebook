@@ -8,7 +8,7 @@ Get suggestions for the next track and write your own transition notes.
 
 ## Installation
 
-- Download the package for your OS
+- Download the package for your OS from the release page (https://github.com/Syrious/Transition-Notebook/releases/latest)
 - Execute the file. An installer will open. Follow the instructions
 
 ## Run as server

@@ -1,3 +1,5 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2I4SDSN4)
+
 # Transition Notebook
 
 Import your Rekordbox collection.

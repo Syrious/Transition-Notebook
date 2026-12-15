@@ -12,7 +12,7 @@ Get suggestions for the next track and write your own transition notes.
 - Execute the file. An installer will open. Follow the instructions
 
 ## Run locally
-After the installation, open the app. You will see a small window that allows you to open network access and quit the application, and a browser window should open with the app itself.
+After the installation, open the app. You will see a small window that allows you to open network access (see below) and quit the application. A browser window should open with showing you the app itself.
 
 ## Run as server
 

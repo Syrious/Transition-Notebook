@@ -41,3 +41,24 @@ When running as a server, open the respective URL in your browser.
 In local mode, you can click the "Quit" button in the small UI window or find the tray icon, right click it and hit "Quit".
 
 For servers, run `docker compose down` from the same folder where the `docker-compose.yml` is located.
+
+# Features
+## Custom transition notes
+
+Hot cues and memory cues are rendered as symbols.
+<img width="1592" height="951" alt="image" src="https://github.com/user-attachments/assets/8dbee70f-b5e1-4081-9ff8-d72b8f138234" />
+
+## Track suggestions
+Based on the current song's tonality and bpm
+<img width="1139" height="1078" alt="image" src="https://github.com/user-attachments/assets/a6910047-3e2e-47d9-be32-7f2fd9dd173e" />
+
+## Settings
+Access setting via the ... menu on the top right
+<img width="483" height="478" alt="image" src="https://github.com/user-attachments/assets/6e5f0f83-6b8e-4b65-88ca-998935d17440" />
+
+## Save session
+Mark played tracks as `played`. They won't be suggested in this session again. 
+A session can be saved, so you can review it later.
+
+<img width="373" height="574" alt="image" src="https://github.com/user-attachments/assets/8a5393de-076d-4f2d-8468-f83fe6244126" />
+

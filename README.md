@@ -49,12 +49,14 @@ Hot cues and memory cues are rendered as symbols.
 <img width="1592" height="951" alt="image" src="https://github.com/user-attachments/assets/8dbee70f-b5e1-4081-9ff8-d72b8f138234" />
 
 ## Track suggestions
-Based on the current song's tonality and bpm
-<img width="1139" height="1078" alt="image" src="https://github.com/user-attachments/assets/a6910047-3e2e-47d9-be32-7f2fd9dd173e" />
+Get suggestions based on the current song's tonality and BPM.
+
+<img width="991" height="1112" alt="image" src="https://github.com/user-attachments/assets/8ee8a070-962b-45ee-9090-bb46d4792d3c" />
 
 ## Settings
 Access setting via the ... menu on the top right
-<img width="483" height="478" alt="image" src="https://github.com/user-attachments/assets/6e5f0f83-6b8e-4b65-88ca-998935d17440" />
+<img width="484" height="476" alt="image" src="https://github.com/user-attachments/assets/423be72e-ecdd-4724-9282-24b6489113d5" />
+
 
 ## Save session
 Mark played tracks as `played`. They won't be suggested in this session again. 
